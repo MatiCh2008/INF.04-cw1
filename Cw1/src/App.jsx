@@ -52,6 +52,11 @@ const App = () => {
   return (
     <div className='container mt-4'>
       <h2>Lista kursów</h2>
+      <div className='row mb-4'>
+        {courses.map((course) => {
+          const remaining = course.capacity - course.enrolled;
+        })}
+      </div>
     </div>
   )
 }
